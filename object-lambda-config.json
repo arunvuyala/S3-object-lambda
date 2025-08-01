@@ -1,0 +1,13 @@
+{
+  "SupportingAccessPoint": "arn:aws:s3:<region>:<account-id>:accesspoint/raw-data-access-point",
+  "TransformationConfigurations": [
+    {
+      "Actions": ["GetObject"],
+      "ContentTransformation": {
+        "AwsLambda": {
+          "FunctionArn": "arn:aws:lambda:<region>:<account-id>:function:RedactS3Object"
+        }
+      }
+    }
+  ]
+}
